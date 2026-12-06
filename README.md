@@ -1,5 +1,6 @@
 # Computational Lifting
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24883433.svg)](https://doi.org/10.5281/zenodo.24883433)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--9767--9976-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-9767-9976)
 
 ### A Structural and Algebraic Approach to Computational Complexity
 
