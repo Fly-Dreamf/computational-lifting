@@ -127,6 +127,21 @@ Research manuscripts, theorem statements, proof
 documentation, and verification materials will be
 archived in this repository.
 
+### Published Preprint
+
+Chen, G. (2026). *Computational Lifting: Effective
+Information Dimension, Hybrid Compression, and
+Proof-System Barriers*. Zenodo.
+
+- **Publication date:** December 5, 2026
+- **Research version:** V2.8
+- **Zenodo version:** v1
+- **DOI:** [10.5281/zenodo.24883433](https://doi.org/10.5281/zenodo.24883433)
+- **Status:** Preprint, pending independent mathematical review
+- **Copyright:** All Rights Reserved
+
+[Read the published preprint](https://doi.org/10.5281/zenodo.24883433)
+
 ## 6. Mathematical Verification
 
 The project adopts a statement-first approach to
