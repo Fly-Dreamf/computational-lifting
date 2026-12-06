@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you reference this research, please cite this repository."
+message: "If you reference this research, please cite the published preprint."
 title: "Computational Lifting: A Structural and Algebraic Approach to Computational Complexity"
 authors:
   - family-names: "Chen"
@@ -9,8 +9,7 @@ abstract: >
   structural compression, effective information dimension,
   weighted symmetry, conditional lifting, algebraic normalization,
   hybrid computational compression, and proof-system barriers.
-  This project is motivated by the P versus NP problem but
-  does not claim to have resolved it.
+  This project does not claim to have resolved P versus NP.
 repository-code: "https://github.com/Fly-Dreamf/computational-lifting"
 url: "https://github.com/Fly-Dreamf/computational-lifting"
 keywords:
@@ -31,6 +30,8 @@ preferred-citation:
     - family-names: "Chen"
       given-names: "Guangzhao"
   year: 2026
+  month: 12
   version: "2.8"
-  url: "https://github.com/Fly-Dreamf/computational-lifting"
-  notes: "Preliminary research manuscript for independent mathematical review."
+  doi: "10.5281/zenodo.24883433"
+  url: "https://doi.org/10.5281/zenodo.24883433"
+  notes: "Preprint published on Zenodo; internal research version V2.8, Zenodo version v1."
